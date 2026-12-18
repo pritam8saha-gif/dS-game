@@ -1,0 +1,6 @@
+{
+  "name": "Guess & Clash",
+  "description": "Real-time multiplayer trivia and word battle game with phone + OTP verification, live lobby tracking, and developer admin telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
